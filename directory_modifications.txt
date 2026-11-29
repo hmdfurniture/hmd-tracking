@@ -1,11 +1,9 @@
 Name, Last Commit Message, Last Commit Date
 20260043, Adicionando o arquivo SZADRS_Dados.txt, 2026-11-15 13:01:53
 20260054, Adicionando o arquivo SZADRS_Dados.txt, 2026-11-15 13:04:32
-20260051, Adicionando o arquivo SZADRS_Dados.txt, 2026-11-08 13:03:31
 20260066, Atualizando o arquivo FTDados.txt, 2026-11-27 13:06:18
 20260049, Adicionando o arquivo SZADRS_Dados.txt, 2026-11-15 13:03:06
 20260062, Atualizando o arquivo FT3Dados.txt, 2026-11-20 13:05:45
-20260053, Adicionando o arquivo SZADRS_Dados.txt, 2026-11-08 13:04:02
 20260069, Atualizando o arquivo FT2Dados.txt, 2026-11-27 13:07:05
 20260045, Adicionando o arquivo SZADRS_Dados.txt, 2026-11-15 13:02:30
 20260068, Atualizando o arquivo FT2Dados.txt, 2026-11-27 13:06:49
