@@ -1,0 +1,11 @@
+﻿Nr. Cliente: 72
+Nome Cliente: HOLLAND&YOUNG EVENT DESIGN
+Local Carga: INDUSTOF DE ESTOFOS E MOBILIARIO
+Local Descarga: CARGO GRISCHA AG
+Data Expedição: 11/12/2026
+Expeditor: Xbslog
+Nr. Encomenda: 00080
+Status: Order not yet dispatched
+Mercadoria: Paletizados
+Marcas: PwC Davos
+
