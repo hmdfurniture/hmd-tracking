@@ -1,0 +1,11 @@
+﻿Nr. Cliente: 73
+Nome Cliente: MONOLOGUE LONDON
+Local Carga: XBS-LOG. TRANSITÁRIOS, LDA.
+Local Descarga: LOGICMOVE STORAGE SOLUTIONS
+Data Expedição: 11/12/2026
+Expeditor: Xbslog
+Nr. Encomenda: 00083
+Status: Order not yet dispatched
+Mercadoria: Paletizados
+Marcas: 
+
