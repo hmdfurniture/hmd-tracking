@@ -1,0 +1,11 @@
+﻿Nr. Cliente: 74
+Nome Cliente: RUE VERTE
+Local Carga: PVM UNIPESSOAL LDA
+Local Descarga: SIMONSEN & CZECHURA A/S
+Data Expedição: 11/12/2026
+Expeditor: Xbslog
+Nr. Encomenda: 00070
+Status: Order not yet dispatched
+Mercadoria: Paletizados
+Marcas: ORD13102 Andersen
+
