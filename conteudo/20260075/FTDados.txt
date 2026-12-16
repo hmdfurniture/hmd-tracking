@@ -1,0 +1,11 @@
+﻿Nr. Cliente: 75
+Nome Cliente: JASPERJASPER
+Local Carga: VARIOS LOCAIS
+Local Descarga: TLS C/O NEM TRANS
+Data Expedição: 31/12/2026
+Expeditor: Xbslog
+Nr. Encomenda: 0062_0078
+Status: Order not yet dispatched
+Mercadoria: Misto - Paletes + Volumes Soltos.
+Marcas: 
+
