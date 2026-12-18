@@ -1,0 +1,11 @@
+﻿Nr. Cliente: 76
+Nome Cliente: ADDISON HOUSE INC
+Local Carga: XBS-LOG. TRANSITÁRIOS, LDA.
+Local Descarga: ADDISON HOUSE INC
+Data Expedição: 18/12/2026
+Expeditor: Recolha Cliente
+Nr. Encomenda: 0072_0075
+Status: 
+Mercadoria: Paletizados
+Marcas: PO#22352 / ZEITTOUNI COUNTRY CLUB |  PO#22361 / cc serena
+
