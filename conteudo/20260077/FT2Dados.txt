@@ -1,7 +1,7 @@
 ﻿m3: 0,77
 Zona Expedição: Alemanha
 Volumes a expedir: 1,00
-Nr. Reserva: 0
+Nr. Reserva: 484766
 Peso : 35,00
 Ldm: 0,00
 Multiplas Recolhas?: Não
