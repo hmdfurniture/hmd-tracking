@@ -1,0 +1,11 @@
+﻿Nr. Cliente: 71
+Nome Cliente: LF INDUSTRIES LIMITED
+Local Carga: XBS-LOG. TRANSITÁRIOS, LDA.
+Local Descarga: A&T TRANSPORT
+Data Expedição: 04/12/2026
+Expeditor: Xbslog
+Nr. Encomenda: 00026_A
+Status: Order not yet dispatched
+Mercadoria: Não Paletizados
+Marcas: 
+
